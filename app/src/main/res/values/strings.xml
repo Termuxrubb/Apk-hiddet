@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">StealthVault</string>
+    <string name="disguise_calc_name">Calculator</string>
+    <string name="disguise_notes_name">QuickNotes</string>
+
+    <!-- Navigation -->
+    <string name="nav_vault">Vault</string>
+    <string name="nav_scanner">Hide Apps</string>
+    <string name="nav_disguise">Disguise</string>
+
+    <!-- Lock / Auth -->
+    <string name="lock_title_setup">Create Vault Lock</string>
+    <string name="lock_subtitle_setup">Protect your hidden games with a private PIN or password</string>
+    <string name="lock_title_confirm">Confirm Your Lock</string>
+    <string name="lock_subtitle_confirm">Re-enter to verify and seal your vault</string>
+    <string name="lock_title_unlock">Enter Passcode</string>
+    <string name="lock_subtitle_unlock">Vault contents stay invisible until unlocked</string>
+    <string name="lock_error_mismatch">Passcodes do not match. Try again.</string>
+    <string name="lock_error_wrong">Incorrect passcode</string>
+    <string name="lock_error_short_pin">Enter at least 4 digits</string>
+    <string name="lock_error_short_pwd">Enter at least 4 characters</string>
+    <string name="lock_mode_pin">PIN</string>
+    <string name="lock_mode_password">Password</string>
+    <string name="lock_action_unlock">Unlock Vault</string>
+    <string name="lock_action_continue">Continue</string>
+    <string name="lock_action_save">Seal Vault</string>
+    <string name="lock_action_skip">Skip</string>
+    <string name="calc_title">Calc</string>
+
+    <!-- Vault Screen -->
+    <string name="vault_hero_tag">STEALTH ACTIVE</string>
+    <string name="vault_hero_tag_decoy">STANDARD SPACE</string>
+    <string name="vault_hero_title">Hidden Game Vault</string>
+    <string name="vault_hero_title_decoy">My Space</string>
+    <string name="vault_stealth_score">Stealth Score</string>
+    <string name="vault_panic_lock">Panic Lock</string>
+    <string name="vault_empty_title">Your vault is empty</string>
+    <string name="vault_empty_desc">Tap Hide Apps below to scan installed games and lock them inside your private vault.</string>
+    <string name="vault_empty_decoy_title">Nothing stored yet</string>
+    <string name="vault_empty_decoy_desc">Apps you move to this space will appear here.</string>
+    <string name="vault_cta_add">Scan &amp; Hide Apps</string>
+    <string name="vault_search_hint">Search inside vault…</string>
+    <string name="vault_launch">Play</string>
+    <string name="vault_unhide">Unhide</string>
+
+    <!-- Filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_games">Games</string>
+    <string name="filter_social">Social</string>
+    <string name="filter_tools">Tools</string>
+
+    <!-- Scanner Screen -->
+    <string name="scanner_title">Hide Games &amp; Apps</string>
+    <string name="scanner_subtitle">Select apps from this device to add to StealthVault</string>
+    <string name="scanner_search_hint">Search installed apps…</string>
+    <string name="scanner_games_only">Games only</string>
+    <string name="scanner_hidden_badge">HIDDEN</string>
+    <string name="scanner_game_badge">GAME</string>
+    <string name="scanner_empty">No matching apps found on this device.</string>
+
+    <!-- Disguise Screen -->
+    <string name="disguise_title">Stealth &amp; Disguise</string>
+    <string name="disguise_subtitle">Hide this app from the drawer, launcher search, and recents</string>
+    <string name="disguise_icon_section">Launcher Icon &amp; Search Stealth</string>
+    <string name="disguise_icon_default">StealthVault</string>
+    <string name="disguise_icon_default_desc">Standard visible shield icon</string>
+    <string name="disguise_icon_calc">Calculator</string>
+    <string name="disguise_icon_calc_desc">Replaces name &amp; icon with Calculator</string>
+    <string name="disguise_icon_notes">QuickNotes</string>
+    <string name="disguise_icon_notes_desc">Replaces name &amp; icon with QuickNotes</string>
+    <string name="disguise_icon_ghost">Total Hide</string>
+    <string name="disguise_icon_ghost_desc">Removed from drawer &amp; search completely</string>
+    <string name="disguise_ghost_warning_title">Hide from Drawer &amp; Search?</string>
+    <string name="disguise_ghost_warning_body">This removes StealthVault from your home screen, app drawer, and launcher search. To reopen it later, dial *#*#7788#*#* in your phone app, open link stealthvault://open, or go to Android Settings → Apps → StealthVault → Open.</string>
+    <string name="disguise_security_section">Lock &amp; Privacy</string>
+    <string name="disguise_calc_cover">Calculator Cover Screen</string>
+    <string name="disguise_calc_cover_desc">Shows a working calculator; type your PIN + = to unlock</string>
+    <string name="disguise_flag_secure">Block Screenshots &amp; Recents</string>
+    <string name="disguise_flag_secure_desc">Blanks the vault preview in Recent Apps switcher</string>
+    <string name="disguise_auto_lock">Auto-Lock on Background</string>
+    <string name="disguise_change_lock">Change Vault Lock</string>
+    <string name="disguise_decoy_lock">Decoy PIN (Fake Vault)</string>
+    <string name="disguise_os_guide_title">Hide Games from OS Search Too</string>
+    <string name="disguise_os_guide_body">Android restricts third-party apps from silently removing other apps from system search. Use Private Space, Secure Folder, or per-app Hide Checklist inside each vaulted game to achieve 100% stealth across launcher search, notifications, and recents.</string>
+    <string name="disguise_open_security">Open System Security Settings</string>
+</resources>

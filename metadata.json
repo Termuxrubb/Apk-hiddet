@@ -1,0 +1,6 @@
+{
+  "name": "StealthVault",
+  "description": "Private app hider and gaming vault with PIN/password lock, calculator disguise, launcher icon hiding, and OS stealth checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
